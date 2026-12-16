@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TravelGo – All-in-One Travel Booking Platform
 
 A starter full-stack travel booking demo inspired by the supplied reference image.
@@ -55,3 +56,7 @@ Frontend: http://localhost:5173
 
 ## Notes
 This is an initial runnable foundation. Before production, add a persistent database, secure production authentication, real inventory/provider APIs, payment gateway verification, rate limiting, logging, tests, and deployment configuration.
+=======
+# TravelGo
+TravelBookingPlatform
+>>>>>>> 60b76e1d08535690c288e9b5df0235ce9968a6e8
